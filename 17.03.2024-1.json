@@ -1,0 +1,25 @@
+{
+    "name": "Andrew Mcguire",
+    "age": 112,
+    "address": {
+        "street": "Colleen Green",
+        "city": "South Richardbury",
+        "state": "Oklahoma",
+        "zip": "49140"
+    },
+    "contact": {
+        "phone": "(260)836-9087x91459",
+        "servicePhone": "800433538"
+    },
+    "birthday": "1913-01-09",
+    "ip": "117.240.183.151",
+    "foo": "bar",
+    "profile": {
+        "about": "Home friend free store American.\nEmployee hold star throughout truth occur write.\nLeft enjoy respond admit animal trip evening event.",
+        "bio": "Quickly recently would defense community run. National response recognize table.\nNice page sing brother. Know father week local spend record involve."
+    },
+    "currency": [
+        "CHF",
+        "Swiss franc"
+    ]
+}
