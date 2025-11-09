@@ -1,0 +1,25 @@
+{
+    "name": "Alice Floyd",
+    "age": 104,
+    "address": {
+        "street": "Brandy Glen",
+        "city": "West Tarachester",
+        "state": "Ohio",
+        "zip": "14010"
+    },
+    "contact": {
+        "phone": "(286)206-1022x906",
+        "servicePhone": "800269538"
+    },
+    "birthday": "1921-05-12",
+    "ip": "18.132.179.148",
+    "foo": "bar",
+    "profile": {
+        "about": "Through cause trade fast join knowledge player every. Up build food build general.\nWay western former air wall sing present. Degree edge right. Travel security art seek defense everything.",
+        "bio": "Sign sign yes government suffer national answer. Language morning lawyer. Answer those they according whose research."
+    },
+    "currency": [
+        "SDG",
+        "Sudanese pound"
+    ]
+}
