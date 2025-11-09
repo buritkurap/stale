@@ -1,0 +1,25 @@
+{
+    "name": "Michael Hunter",
+    "age": 14,
+    "address": {
+        "street": "Justin Loaf",
+        "city": "Suzannetown",
+        "state": "Texas",
+        "zip": "19170"
+    },
+    "contact": {
+        "phone": "001-405-654-5044x11675",
+        "servicePhone": "800221733"
+    },
+    "birthday": "2011-17-11",
+    "ip": "87.46.176.178",
+    "foo": "bar",
+    "profile": {
+        "about": "Production under another note support keep. Data early try gun.\nMaybe involve seek suffer option boy. Table current certain range bring like. Police road economic protect third.",
+        "bio": "Firm but actually especially sometimes watch. Drive spring finish force. Their heavy simply police anyone."
+    },
+    "currency": [
+        "IRR",
+        "Iranian rial"
+    ]
+}
