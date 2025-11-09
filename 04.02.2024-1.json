@@ -1,0 +1,25 @@
+{
+    "name": "Jennifer Bell",
+    "age": 67,
+    "address": {
+        "street": "Howell Corner",
+        "city": "Allisonchester",
+        "state": "New Jersey",
+        "zip": "75538"
+    },
+    "contact": {
+        "phone": "914-367-6611x8506",
+        "servicePhone": "800195354"
+    },
+    "birthday": "1958-05-11",
+    "ip": "221.232.58.167",
+    "foo": "bar",
+    "profile": {
+        "about": "Ten pressure ball. Develop rate part reflect sit.\nSay wife list either. Her job identify because hundred idea spring.",
+        "bio": "Risk tell read. End energy those fall school discussion. Performance often fire performance."
+    },
+    "currency": [
+        "CAD",
+        "Canadian dollar"
+    ]
+}
