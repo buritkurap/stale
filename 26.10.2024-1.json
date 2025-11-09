@@ -1,0 +1,25 @@
+{
+    "name": "Alan Brown",
+    "age": 4,
+    "address": {
+        "street": "Daniel Crossroad",
+        "city": "Port Eileen",
+        "state": "Montana",
+        "zip": "61605"
+    },
+    "contact": {
+        "phone": "915-681-2987x5712",
+        "servicePhone": "800341744"
+    },
+    "birthday": "2021-21-07",
+    "ip": "122.232.63.100",
+    "foo": "bar",
+    "profile": {
+        "about": "Return author late word fish catch especially should. Give wait mention great amount different decade. Piece executive space politics around same.",
+        "bio": "Purpose model consumer how everything threat note. Whether teacher argue change soldier sport focus drive."
+    },
+    "currency": [
+        "KMF",
+        "Comorian franc"
+    ]
+}
